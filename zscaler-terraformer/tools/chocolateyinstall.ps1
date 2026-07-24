@@ -17,15 +17,15 @@ $toolsDir = Split-Path $MyInvocation.MyCommand.Definition
 $packageName = 'zscaler-terraformer'
 
 # Use the release version directly (from GitHub tag)
-$version = "2.1.19"
+$version = "2.1.20"
 
 # URL and checksum for the 64-bit .zip file
 $url64bit = "https://github.com/zscaler/zscaler-terraformer/releases/download/v$version/zscaler-terraformer_$version`_windows_amd64.zip"
-$checksum64bit = '0795d4296e5146bb6fdabf7f0bd2ee4f810613acfc04ecec80a27217d03de7f8'
+$checksum64bit = '213409eedd6d902e287ad1df3fa2ed844640155b2226e3128fcaf19023900711'
 
 # URL and checksum for the 32-bit .zip file
 $url32bit = "https://github.com/zscaler/zscaler-terraformer/releases/download/v$version/zscaler-terraformer_$version`_windows_386.zip"
-$checksum32bit = '91b44b7b6232831b8567e633426e98a3dbc8e4945bd9b28ca5bb926960404b8b'
+$checksum32bit = '405ac2be0f34a08d5e610cb2618813e87ea043c35074b96056015e1974f5450b'
 
 # Download, verify, and unzip the package
 $packageArgs = @{
